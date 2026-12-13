@@ -6,6 +6,9 @@
 
 **Connect researchers. Build teams. Move ideas forward.**
 
+[![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-documentation-8CA1AF?style=for-the-badge&logo=readthedocs&logoColor=white)](https://research-collaboration-mentorship-platform.readthedocs.io/en/latest/)
+[![GitHub](https://img.shields.io/badge/GitHub-source%20code-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform)
+
 ![University of Portsmouth](https://img.shields.io/badge/University-Portsmouth-1e3a8a)
 ![Frontend](https://img.shields.io/badge/Frontend-React%2018%20%C2%B7%20Vite-2563eb)
 ![Backend](https://img.shields.io/badge/Backend-Node.js%2024%20%C2%B7%20Express%205-339933)
@@ -46,8 +49,19 @@ npm start                      # http://localhost:3000
 
 Sign in with a demo account from the buttons on the sign-in page (password `Demo@1234`).
 
+## Important links
+
+| Link | What it is |
+|---|---|
+| 🌐 [rcmp-team02.me](https://rcmp-team02.me) | the live website |
+| 📘 [Read the Docs](https://research-collaboration-mentorship-platform.readthedocs.io/en/latest/) | full project documentation, built with Sphinx from `docs/source` |
+| 💻 [GitHub repository](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform) | source code, pull requests and history |
+| ✅ [CI runs](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/actions/workflows/ci.yml) | every automated test run on GitHub Actions |
+| 🐞 [Issues](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/issues) | bugs and feature requests |
+
 ## Table of contents
 
+0. [Important links](#important-links)
 1. [Overview](#1-overview)
 2. [Project goals](#2-project-goals)
 3. [Features](#3-features)
@@ -378,6 +392,8 @@ Stated plainly so nobody is surprised:
 Individual contributions are recorded in the report's Contributions Table and are visible in the commit history. Each member's code piece was merged through its own pull request: [#3 Rameel (`normaliseTags`)](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/pull/3), [#4 Sami (`matchScore`)](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/pull/4), [#5 Ahmad (`relativeTime`)](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/pull/5), [#6 Hafiz (`formatFileSize`)](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/pull/6). The steps and the proof links are in [`docs/CONTRIBUTING_STEPS.md`](docs/CONTRIBUTING_STEPS.md) and [`docs/EVIDENCE.md`](docs/EVIDENCE.md).
 
 ## 16. Documentation
+
+The full documentation is published on **[Read the Docs](https://research-collaboration-mentorship-platform.readthedocs.io/en/latest/)**. The files below are the sources in this repository.
 
 | Document | Contents |
 |---|---|
