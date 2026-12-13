@@ -6,6 +6,10 @@
 
 **Connect researchers. Build teams. Move ideas forward.**
 
+### 🌐 Live site: [rcmp-team02.me](https://rcmp-team02.me)
+
+[![Live site](https://img.shields.io/badge/Live%20site-rcmp--team02.me-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rcmp-team02.me)
+
 ![University of Portsmouth](https://img.shields.io/badge/University-Portsmouth-1e3a8a)
 ![Frontend](https://img.shields.io/badge/Frontend-React%2018%20%C2%B7%20Vite-2563eb)
 ![Backend](https://img.shields.io/badge/Backend-Node.js%2024%20%C2%B7%20Express%205-339933)
@@ -15,6 +19,11 @@
 ![Mutation score](https://img.shields.io/badge/Mutation%20score-92%25-0d9488)
 ![Status](https://img.shields.io/badge/Status-Coursework%202-d97706)
 [![CI](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform/actions/workflows/ci.yml)
+
+![Hosted on Render](https://img.shields.io/badge/Hosting-Render-46E3B7?logo=render&logoColor=white)
+![Database on Supabase](https://img.shields.io/badge/Database-Supabase-3FCF8E?logo=supabase&logoColor=white)
+![E-mail by Brevo](https://img.shields.io/badge/E--mail-Brevo-0B996E?logo=brevo&logoColor=white)
+![Domain on Namecheap](https://img.shields.io/badge/Domain-Namecheap-DE3723?logo=namecheap&logoColor=white)
 
 </div>
 
@@ -135,6 +144,19 @@ Details, the Coursework 1 to Coursework 2 changes and the rationale are in [`doc
 | CI/CD | GitHub Actions with a PostgreSQL service, Docker, Docker Compose | matches |
 
 **Additions beyond Coursework 1** (documented as changes in the report): the Scout help assistant, public pricing and contact pages with an administrator inbox, e-mail PIN verification (on when a mail provider is configured), a Supabase-ready connection (`?sslmode=require`) and the real-administrator bootstrap account.
+
+### Live deployment
+
+The production site runs at **[https://rcmp-team02.me](https://rcmp-team02.me)**.
+
+| Part | Service | What it does |
+|---|---|---|
+| Hosting | [Render](https://render.com) | builds the `Dockerfile` and runs the Node.js server and React client; provides TLS |
+| Database | [Supabase](https://supabase.com) | managed PostgreSQL, reached through the Session pooler with `?sslmode=require` |
+| E-mail | [Brevo](https://www.brevo.com) | sends the 6-digit sign-up PIN and password-reset e-mails from `noreply@rcmp-team02.me` (SPF, DKIM and DMARC set up) |
+| Domain | [Namecheap](https://www.namecheap.com) | registers `rcmp-team02.me` and holds its DNS records |
+
+Setup notes: [`docs/EMAIL_SETUP.md`](docs/EMAIL_SETUP.md) for Brevo, [`supabase/README.md`](supabase/README.md) for the database. The demo accounts can't sign in on the live site, so create your own account there. On Render's free plan the site sleeps when idle, so the first visit can take about a minute to load.
 
 ## 6. Screenshots
 
